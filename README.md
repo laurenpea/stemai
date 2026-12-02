@@ -14,6 +14,9 @@ and are not in the map yet.
 ## Maintenance and contact
 
 - **Last updated:** December 2, 2026
+- **Future updates:** the team does not plan to keep updating the project after
+  the course ends. The data is a snapshot from the build date shown on the
+  Methodology page.
 - **Contact for questions or issues, and course staff contact person:**
   Lauren Peabody, <lmpeabody@ucsd.edu>
 
@@ -68,12 +71,77 @@ instead.
 Downloads are cached in `.cache`, which is also gitignored, so re-running the
 script is quick.
 
-## Data sources
+## Resources
 
-- Program locations: [The Blue Alliance API v3](https://www.thebluealliance.com/apidocs/v3)
-- Demographics: [Census ACS 5-year estimates](https://www.census.gov/data/developers/data-sets/acs-5year.html) at the ZCTA level
-- ZIP area locations: [Census ZCTA Gazetteer files](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html)
-- Base map: [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)
+Every source below is also cited on the site's Methodology, Research or Context
+page.
+
+### Data used to build the map
+
+1. The Blue Alliance. *The Blue Alliance API v3*. FRC team list.
+   https://www.thebluealliance.com/apidocs/v3
+2. FTCScout. *FTCScout public API*. FTC team list.
+   https://ftcscout.org/api
+3. U.S. Census Bureau. *American Community Survey 5-year estimates*, ZCTA level
+   (tables B01003, B19013, B17001, B03002).
+   https://www.census.gov/data/developers/data-sets/acs-5year.html
+4. U.S. Census Bureau. *Gazetteer files* (ZCTA, place and county subdivision).
+   https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html
+5. OpenStreetMap contributors. Base map tiles.
+   https://www.openstreetmap.org/copyright
+
+### Research
+
+6. Tai, R. H., Liu, C. Q., Maltese, A. V., & Fan, X. (2006). Planning early for
+   careers in science. *Science, 312*, 1143-1144.
+   https://doi.org/10.1126/science.1128690
+7. Maltese, A. V., & Tai, R. H. (2010). Eyeballs in the fridge: Sources of early
+   interest in science. *International Journal of Science Education, 32*(5),
+   669-685. https://doi.org/10.1080/09500690902792385
+8. Meschede, T., Erickson Warfield, M., Hoover, M., Haque, Z., Zhang, Y.,
+   Melchior, A., & Burack, C. (2024). *FIRST Longitudinal Study: 10-year
+   cumulative report*. Brandeis University.
+   https://www.firstinspires.org/hubfs/web/about/report/first-longitudinal-study-10-year-cumulative-report.pdf
+   (summary: https://www.firstinspires.org/about/impact)
+9. U.S. Department of Education, Office for Civil Rights. *Civil Rights Data
+   Collection, 2020-21*. https://civilrightsdata.ed.gov/
+10. Leung, V., Cardichon, J., Scott, C., & Darling-Hammond, L. (2021).
+    *Inequitable opportunity to learn: Student access to advanced mathematics
+    and science courses*. Learning Policy Institute.
+    https://learningpolicyinstitute.org/product/crdc-course-access-report
+11. National Science Board. (2023). *Elementary and secondary STEM education*
+    (Science and Engineering Indicators 2024, NSB-2023-31).
+    https://ncses.nsf.gov/pubs/nsb202331
+12. Afterschool Alliance. (2021). *STEM learning in afterschool on the rise, but
+    barriers and inequities exist*.
+    https://afterschoolalliance.org/documents/AA3PM/AA3PM-STEM-Report-2021.pdf
+13. Afterschool Alliance. (2026). *Afterschool STEM takes off*.
+    https://afterschoolalliance.org/documents/AA3PM-2025/AA3PM-Afterschool-STEM-Takes-Off-Report-2026.pdf
+
+### Existing tools we compared against
+
+14. FIRST. *Team and event search*. https://www.firstinspires.org/team-event-search
+15. The Blue Alliance. https://www.thebluealliance.com/
+16. Project Lead The Way. *School Locator*. https://www.pltw.org/school-locator
+17. National Center for Education Statistics. https://nces.ed.gov/
+18. Urban Institute. *Data catalog*. https://datacatalog.urban.org/
+
+## Limitations
+
+The full list is on the site's Methodology page. In short:
+
+- FIRST team data is self reported by mentors and can be wrong or out of date.
+- Every program is placed at a ZIP area or city center, not its exact address.
+  FTC teams get the ZIP area nearest their city center, which in a large city
+  can be far from the team.
+- Only FRC and FTC are included. PLTW and other programs are not.
+- ACS numbers are survey estimates with margins of error, largest for small ZIP
+  areas, and the margins are not shown.
+- The demographics describe the area around a program, not the students in it.
+- Only the 50 states and Washington, D.C. are included.
+- The data is a snapshot and is not updated automatically.
+- The map shows data side by side. It cannot tell you why an area has more or
+  fewer programs, and a missing marker does not mean no program exists there.
 
 ## Deploying
 
