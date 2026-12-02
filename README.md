@@ -11,6 +11,12 @@ Right now the map includes FIRST Robotics Competition (FRC) and FIRST Tech
 Challenge (FTC) teams. Project Lead The Way and other program types are planned
 and are not in the map yet.
 
+## Maintenance and contact
+
+- **Last updated:** December 2, 2026
+- **Contact for questions or issues, and course staff contact person:**
+  Lauren Peabody, <lmpeabody@ucsd.edu>
+
 ## Pages
 
 - **Map** - every program as a marker, with filters for state, median household
@@ -74,6 +80,15 @@ script is quick.
 Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and
 publishes it to GitHub Pages. Pages must be set to build from GitHub Actions in
 the repository settings.
+
+## AI use
+
+We used Claude (Anthropic), through Claude Code, to help write and debug the
+data scripts and the website code. The AI did not supply any data: every number
+on the site is produced by the scripts in `scripts/` from the public sources
+listed above. The team chose the question, sources and program types, and
+reviewed and tested the code before committing it. The same disclosure is on the site's
+footer and Methodology page.
 
 ## Accessibility
 

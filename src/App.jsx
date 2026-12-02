@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import MapPage from './pages/MapPage.jsx'
 import Research from './pages/Research.jsx'
 import Context from './pages/Context.jsx'
@@ -80,6 +80,13 @@ export default function App() {
           STEMAI is a student class project. It shows program locations and
           demographic data for the surrounding area side by side so you can
           explore the data and draw your own conclusions.
+        </p>
+        <p className="aiNote">
+          <strong>AI disclosure:</strong> we used an AI coding assistant
+          (Claude, by Anthropic) to help write this site's code and data
+          scripts. Every number comes from public data processed by those
+          scripts, not from the AI.{' '}
+          <Link to="/methodology">How we used AI</Link>
         </p>
       </footer>
     </div>
