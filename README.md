@@ -14,9 +14,10 @@ and are not in the map yet.
 ## Maintenance and contact
 
 - **Last updated:** December 2, 2026
-- **Future updates:** the team does not plan to keep updating the project after
-  the course ends. The data is a snapshot from the build date shown on the
-  Methodology page.
+- **Future updates:** the team plans to keep updating the project after the
+  course ends, including adding more program types such as Project Lead The
+  Way. The data on the site is a snapshot from the build date shown on the
+  Methodology page until it is rebuilt.
 - **Contact for questions or issues, and course staff contact person:**
   Lauren Peabody, <lmpeabody@ucsd.edu>
 
@@ -139,7 +140,8 @@ The full list is on the site's Methodology page. In short:
   areas, and the margins are not shown.
 - The demographics describe the area around a program, not the students in it.
 - Only the 50 states and Washington, D.C. are included.
-- The data is a snapshot and is not updated automatically.
+- The data is a snapshot from its build date and is not refreshed
+  automatically between updates.
 - The map shows data side by side. It cannot tell you why an area has more or
   fewer programs, and a missing marker does not mean no program exists there.
 
