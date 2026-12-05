@@ -290,6 +290,32 @@ export default function Methodology() {
       </section>
 
       <section>
+        <h2>AI use</h2>
+        <p>
+          We used Claude, an AI assistant made by Anthropic, through the Claude
+          Code tool to support our work on this project. It helped us:
+        </p>
+        <ul>
+          <li>
+            write and debug the data scripts that download, clean and join the
+            program and Census data
+          </li>
+          <li>
+            build the website itself, including the map, filters, program
+            table and accessibility features
+          </li>
+        </ul>
+        <p>
+          The AI did not supply any of the data. Every count, location and
+          demographic figure on this site is produced by our scripts from the
+          public sources listed above, and the counts on this page are read
+          from the reports those scripts write. Our team chose the question,
+          the data sources and the program types, and we reviewed and tested
+          the AI's code before using it.
+        </p>
+      </section>
+
+      <section>
         <h2>Rebuilding the data</h2>
         <p>
           The FRC script is <code>scripts/buildData.mjs</code> in our

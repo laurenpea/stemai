@@ -184,6 +184,10 @@ section article {
   margin: 0 auto;
 }
 
+.footer .aiNote {
+  margin-top: 8px;
+}
+
 /* accessibility helpers */
 .srOnly {
   position: absolute;
